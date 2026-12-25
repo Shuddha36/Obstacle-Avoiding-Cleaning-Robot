@@ -117,11 +117,11 @@ The evaluation was qualitative and did not include numerical performance benchma
 
 This project was collaboratively developed by:
 
+- Shuddha Sourav Prachi
+- Pratima Dey Emu
 - Rwittik Sarker
 - MD Rana Mustafa
 - Yeasin Arafat
-- Shuddha Sourav Prachi
-- Pratima Dey Emu
 
 ## Acknowledgments
 
