@@ -101,13 +101,6 @@ The evaluation was qualitative and did not include numerical performance benchma
 - Improve sensor and motor-control performance.
 - Explore a four-wheel configuration for improved stability and maneuverability.
 
-## Project Demonstration
-
-Watch the project demonstration:
-
-[![Project Video](https://img.youtube.com/vi/EH0-cEbXnjc/0.jpg)](https://youtu.be/EH0-cEbXnjc)
-
-[Watch on YouTube](https://youtu.be/EH0-cEbXnjc)
 
 ## Project Information
 
